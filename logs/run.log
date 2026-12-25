@@ -1,0 +1,12 @@
+X=1000000000 exceptions=55148281 largest=999999998 density=0.05514828
+fnv1a64_exceptions_le64=7eff871527aba3e0
+decade [1,10) exceptions=5 density=0.55555556
+decade [10,100) exceptions=22 density=0.24444444
+decade [100,1000) exceptions=153 density=0.17000000
+decade [1000,10000) exceptions=1147 density=0.12744444
+decade [10000,100000) exceptions=8740 density=0.09711111
+decade [100000,1000000) exceptions=73745 density=0.08193889
+decade [1000000,10000000) exceptions=629639 density=0.06995989
+decade [10000000,100000000) exceptions=5485400 density=0.06094889
+decade [100000000,1000000000) exceptions=48949430 density=0.05438826
+decade [1000000000,1000000001) exceptions=0 density=0.00000000

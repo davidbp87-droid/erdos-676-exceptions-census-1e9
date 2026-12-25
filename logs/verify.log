@@ -1,0 +1,8 @@
+exceptions <=10^6 recomputed independently: 83812 match OK
+largest claimed exception 999999998: no representation (modular criterion) OK
+n=999999999 representable with p=3, a=111111111, b=0 OK
+n=1000000000 representable with p=2, a=250000000, b=0 OK
+summary decade counts sum to 55148281 and match <=10^6 subtotal OK
+negative control (b<=p instead of b<p changes exceptions): detected OK
+negative control (mutated exception list): detected OK
+ALL CHECKS PASSED
