@@ -4,10 +4,10 @@ Repository: https://github.com/davidbp87-droid/erdos-676-exceptions-census-1e9
 
 ## Problem and status
 Is every sufficiently large integer of the form a p^2+b with p prime,
-a>=1, 0<=b<p? Open (erdosproblems.com/676); almost all integers have the
-form and exceptions up to x are O(x/(log x)^c). A Dec 2026 density-criterion
-result for general widths does not settle eventual coverage. OEIS: A390181
-(exceptional integers).
+a>=1, 0<=b<p? No: infinitely many exceptions have been proved
+(Howe et al.; review 225jdt; update 2026-12-25). Almost all integers
+have the form and exceptions up to x are O(x/(log x)^c).
+OEIS: A390181 (exceptional integers).
 
 ## Result
 Exact census of exceptions n<=1,000,000,000 by segmented interval marking:
@@ -30,7 +30,8 @@ gcc -O2 -std=c11 -o main main.c -lm && nice -n 10 ./main 1000000000 data/summary
 ## Caveats
 OEIS A390181 was identified but its b-file extent was not returned by the
 search index used; the claim is the census to 10^9, not a specific b-file
-extension. Finite data do not settle whether exceptions are infinite.
+extension. (Exceptions are in fact infinite, by Howe et al. above;
+this finite census neither proves nor is needed for that.)
 
 ## Authorship and disclosures
 

@@ -1,11 +1,16 @@
 # Erdős #676 — exceptions to n=a p^2+b up to 10^9
 
+**Update (2026-12-25):** infinitely many exceptions have now been
+proved (Howe et al.; review 225jdt), so the answer to the eventual-
+coverage question is negative. The census below is finite data
+consistent with that, not evidence about infinitude.
+
 ## Problem and status
 Is every sufficiently large integer of the form a p^2+b with p prime,
-a>=1, 0<=b<p? Open (erdosproblems.com/676); almost all integers have the
-form and exceptions up to x are O(x/(log x)^c). A Dec 2026 density-criterion
-result for general widths does not settle eventual coverage. OEIS: A390181
-(exceptional integers).
+a>=1, 0<=b<p? No: infinitely many exceptions have been proved
+(Howe et al.; review 225jdt; update 2026-12-25). Almost all integers
+have the form and exceptions up to x are O(x/(log x)^c).
+OEIS: A390181 (exceptional integers).
 
 ## Finite result obtained here
 Exact census of exceptions n<=1,000,000,000 by segmented interval marking:
@@ -23,7 +28,8 @@ a>=1, in blocks of 10^7. Exact integer arithmetic.
 ## Caveats
 OEIS A390181 was identified but its b-file extent was not returned by the
 search index used; the claim is the census to 10^9, not a specific b-file
-extension. Finite data do not settle whether exceptions are infinite.
+extension. (Exceptions are in fact infinite, by Howe et al. above;
+this finite census neither proves nor is needed for that.)
 This is a partial finite advance only: the problem remains open, no complete
 solution and no prize eligibility is claimed.
 
